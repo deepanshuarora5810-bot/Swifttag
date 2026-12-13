@@ -1,0 +1,15 @@
+# Compiled Java class files
+bin/
+*.class
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Archives
+*.zip
+
+# Local env files
+.env
